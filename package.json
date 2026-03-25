@@ -1,0 +1,31 @@
+{
+  "name": "netflix-ad-bypass",
+  "displayName": "Streaming Ad Bypass",
+  "version": "1.0.0",
+  "description": "Mute, hide, and fast-forward through ads on Netflix and Disney+ style SPAs.",
+  "author": "",
+  "scripts": {
+    "dev": "plasmo dev",
+    "build": "plasmo build",
+    "package": "plasmo package"
+  },
+  "dependencies": {
+    "plasmo": "0.88.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@types/chrome": "0.0.287",
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.1",
+    "typescript": "5.6.3"
+  },
+  "manifest": {
+    "permissions": ["scripting", "storage", "alarms"],
+    "host_permissions": [
+      "*://*.netflix.com/*",
+      "*://*.disneyplus.com/*",
+      "https://chilltown.co/*"
+    ]
+  }
+}

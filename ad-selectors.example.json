@@ -1,0 +1,9 @@
+{
+  "adContainers": [
+    ".obfuscated-class-1",
+    "[data-uia='ad-badge']"
+  ],
+  "skipButtons": [
+    ".skip-ad-btn"
+  ]
+}
